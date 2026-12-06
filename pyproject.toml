@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exam-socratic-tutor"
+version = "0.1.0"
+description = "Offline CLI that turns university & engineering notes into tiered Socratic study plans and anti-cheat LLM system prompts."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.9"
+authors = [{ name = "Andrés Valero" }]
+keywords = ["ESTUDIA", "socratic", "study", "cli", "education", "engineering"]
+dependencies = []
+
+[project.scripts]
+socratic = "socratic.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
